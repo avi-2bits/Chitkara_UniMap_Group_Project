@@ -1,7 +1,7 @@
 body {
   margin: 0 auto;
-  max-width: 1200px;
-  padding: 20px;
+  max-width: 1400px;
+  padding: 10px;
   font-family: Arial, sans-serif;
   color: #1a1a1a;
 }
@@ -10,6 +10,42 @@ body {
   border-bottom: 1px solid #ccc;
   padding-bottom: 12px;
   margin-bottom: 20px;
+}
+
+.header-box img {
+  vertical-align: middle;
+}
+
+.header-box strong {
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.header-box nav {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* Map Layout & Sidebar */
+
+.map-layout {
+  display: flex;
+  gap: 20px;
+}
+
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background-color: #f9f9f9;
+  padding: 10px;
+}
+
+.sidebar ul a {
+  color: #0066cc;
+}
+
+.map-container {
+  overflow-x: auto;
 }
 
 /* Gallery */
